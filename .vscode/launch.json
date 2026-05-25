@@ -1,0 +1,108 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "EmployeeManagementProject.Main",
+      "projectName": "FullStack_428f5925"
+    },
+    {
+      "type": "java",
+      "name": "Series",
+      "request": "launch",
+      "mainClass": "Series",
+      "projectName": "FullStack_428f5925"
+    },
+    {
+      "type": "java",
+      "name": "Employee",
+      "request": "launch",
+      "mainClass": "Employee",
+      "projectName": "FullStack_428f5925"
+    },
+    {
+      "type": "java",
+      "name": "StudentManagement",
+      "request": "launch",
+      "mainClass": "StudentManagement",
+      "projectName": "FullStack_428f5925"
+    },
+    {
+      "type": "java",
+      "name": "Reversearray",
+      "request": "launch",
+      "mainClass": "Reversearray",
+      "projectName": "FullStack_428f5925"
+    },
+    {
+      "type": "java",
+      "name": "Numberpartten",
+      "request": "launch",
+      "mainClass": "Numberpartten",
+      "projectName": "FullStack_428f5925"
+    },
+    {
+      "type": "java",
+      "name": "Reversepartten",
+      "request": "launch",
+      "mainClass": "Reversepartten",
+      "projectName": "FullStack_428f5925"
+    },
+    {
+      "type": "java",
+      "name": "Startrianglepattern",
+      "request": "launch",
+      "mainClass": "Startrianglepattern",
+      "projectName": "FullStack_428f5925"
+    },
+    {
+      "type": "java",
+      "name": "Multiplicationtable",
+      "request": "launch",
+      "mainClass": "Multiplicationtable",
+      "projectName": "FullStack_428f5925"
+    },
+    {
+      "type": "java",
+      "name": "Sum",
+      "request": "launch",
+      "mainClass": "Sum",
+      "projectName": "FullStack_428f5925"
+    },
+    {
+      "type": "java",
+      "name": "Sample",
+      "request": "launch",
+      "mainClass": "Sample",
+      "projectName": "FullStack_428f5925"
+    },
+    {
+      "type": "java",
+      "name": "Large",
+      "request": "launch",
+      "mainClass": "Large",
+      "projectName": "FullStack_428f5925"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "c:/Users/HARIKUMAR/OneDrive/Desktop/FullStack",
+      "program": "c:/Users/HARIKUMAR/OneDrive/Desktop/FullStack/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}
